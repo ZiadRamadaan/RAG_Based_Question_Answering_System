@@ -1,0 +1,9 @@
+streamlit
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+transformers>=4.56
+torch
+faiss-cpu
+pypdf
